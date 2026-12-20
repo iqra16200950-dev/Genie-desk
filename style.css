@@ -5,11 +5,14 @@
 }
 body {
     background-color: rgb(131, 113, 236);
-    background-image: url("stars.png");
-    background-size:cover;
-    background-position: center;     
-    background-blend-mode:lighten;
-    background-repeat:repeat;
+     background-image:
+        radial-gradient(#ffffff 1px, transparent 1px),
+        radial-gradient(#b8a5ff 1px, transparent 1px),
+        url("stars.png");
+    background-size: 75px 75px, 110px 110px, 350px 350px;
+    background-position: 0 0, 40px 30px, center;
+    background-repeat: repeat;
+    background-attachment: fixed;
     color:#0e0736;
     font-family:"Beau Rivage", cursive;
     text-align: center;
@@ -23,9 +26,17 @@ body {
         
 }
 
-header h1
+header h1{
+     font-family: "Beau Rivage", cursive;
+    font-size: 52px;
+    margin: 4px 0;
+    color: #e5d5ff;
+    text-shadow: 0 0 15px #b8a5ff;
+}
+
 header p,
 footer p{
+    font-size:35px;
     margin: 4px 0;
 }
 
@@ -61,24 +72,24 @@ aside a{
  }
 
  main{
-    position:relative;
-    width: 500px ;
+    position: relative;
+    width: 500px;
     height: 300px;
-    margin:170px auto;
-    
+    margin: 170px auto;
+
  }
 
  section {
-position: relative;
- z-index: 2;
- width:100%;
- height: 100%;
- padding-top: 24px;
- background-color: mediumlateblue;
- background-image:url("https://www.transparenttextures.com/patterns/dark-wood.png");
- border: 7px solid slateblue;
- box-shadow:0 10px 25px rgba(0, 0, 0, 0.5);
- border-radius: 4dvh 4dvh 4dvh 4dvh;
+  position: relative;
+    z-index: 5;
+    width: 100%;
+    height: 100%;
+    padding-top: 24px;
+    background-color: mediumpurple;
+    background-image:url("https://www.transparenttextures.com/patterns/dark-wood.png");
+    border: 7px solid slateblue;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+    border-radius: 4vh;
  }
 
  .notebook{
@@ -90,7 +101,7 @@ position: relative;
     padding: 34px 16px 20px 22px;
     transform: rotate(-3deg);
     box-shadow: inset 14px 0 18px -10px rgba(0, 0, 0, 0.4), 0 6px 14px rgba(0, 0, 0, 0.4);
-
+   
  }
 
  .notebook h2 {
@@ -155,26 +166,54 @@ figcaption {
 
 .drawer{
     position: absolute;
-    z-index: 1;
-    background-color:#1b0d4a;
+    z-index: 3;
+    background-color: #1b0d4a;
     border: 4px solid #170736;
     padding: 10px;
-    box-shadow: inset 0 0 18px rgba(0, 0, 0, 0.45);
-    transition: transform 0.4s ease;
-
+    box-shadow:inset 0 0 18px rgba(0, 0, 0, 0.45),0 5px 12px rgba(0, 0, 0, 0.4);
+    transition: transform 0.5s ease;
+    overflow: hidden;
 }
 
 #top-drawer{
-    position: relative;
+   position: absolute;
     left: 80px;
     top: -24px;
     width: 300px;
     height: 185px;
-    padding-top: 30px;
+    padding: 10px;
+    z-index: 4;
+    overflow: hidden;
+    background: #1b0d4a;
+    border: 4px solid #170736;
 }
 
-#top-drawer:hover {
-    transform: translateY(-135px)
+#top-drawer:hover {  
+     transform: translateY(-145px);
+}
+
+#top-drawer article{
+    width: 100%;
+    height:100%;
+    box-sizing:border-box;
+    background: #eee7f4;
+    color: #251b3e;
+    padding: 12px;
+    overflow-y: auto;
+    overflow-x: hidden;
+   
+}
+
+#top-drawer article::-webkit-scrollbar {
+    width: 10px;
+}
+
+#top-drawer article::-webkit-scrollbar-track {
+    background: #d5c9e5;
+}
+
+#top-drawer article::-webkit-scrollbar-thumb {
+    background: #79639e;    
 }
 
 #left-drawer{
@@ -187,5 +226,5 @@ figcaption {
 }
 
 #left-drawer:hover{
-    transform: translateX(-165px);
+    transform: translateX(-230px);
 }
