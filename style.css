@@ -140,7 +140,7 @@ ul {
 
 figure img {
     width: 100%;
-    height: 95px;
+    height: 100%;
     object-fit: cover;
     display: block;
 }
@@ -148,6 +148,7 @@ figure img {
 figcaption {
     font-size: 0.8rem;
     margin-top: 4px;
+    background-color: #ca8afe;
 }
 
 .song {
@@ -216,6 +217,31 @@ figcaption {
     background: #79639e;    
 }
 
+#right-drawer {
+    position: absolute;
+    top:25px;
+    right:-24px;
+    width:220px;
+    height:210px;
+    padding:10px;
+    z-index: 1;
+    background-color: #1b0d4a;
+    border: 4px solid #170736;
+    box-shadow:inset 0 0 18px rgba(0, 0, 0, 0.45), 0 8px 15px rgba(0,0,0,0.5);
+    transition: transform 0.5s ease;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+#right-drawer:hover{
+    transform: translateX(230px);
+}
+
+#right-drawer p,blockquote{
+    text-align: center;
+    color:#e5d5ff;
+}
+
 #left-drawer{
     top: 25px;
     left: -24px;
@@ -227,4 +253,24 @@ figcaption {
 
 #left-drawer:hover{
     transform: translateX(-230px);
+}
+
+#bottom-drawer{
+    position: absolute;
+    bottom: -24px;
+    left: 80px;
+    width: 300px;
+    height: 185px;
+    padding: 10px;
+    z-index: 1;
+    background-color: #1b0d4a;
+    border: 4px solid #170736;
+    box-shadow: inset 0 0 18px rgba(0, 0, 0, 0.45), 0 8px 15px rgba(0,0,0,0.5);
+    transition: transform 0.5 ease;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+#bottom-drawer:hover{
+    transform: translateY(145px)
 }
