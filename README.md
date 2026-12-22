@@ -10,3 +10,5 @@ CSS
 
 Overall Thoughts:
 This project was veryyy fun to do , i really love how i cud whip it up in a few hours and it was really really easy to figure out for a beginner like me .Though there was that one annoying typo that messed stuff up , i wa able to find it and fix it so yay. The guide was amazing to actually learn and understand.
+
+credits to: Alisha for helping me fix sum stuff
